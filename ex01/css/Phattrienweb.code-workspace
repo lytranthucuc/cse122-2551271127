@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../Phattrienweb"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "cse122-2551271127"
+	}
+}
