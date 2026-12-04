@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #EEF2F7;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+header {
+  padding: 20px 26px;
+  background: #0f766e;
+  color: #FFFFFF;
+}
+
+header h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+header p {
+  margin: 0;
+  font-size: 13px;
+}
+
+form {
+  padding: 22px 26px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.o-nhap {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.hang-kiem {
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.hang-kiem input {
+  justify-self: end;
+  margin: 0 55px 0 0;
+}
+
+.hang-kiem label {
+  margin: 0;
+  padding-left: 85px;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.nut {
+  display: flex;
+  gap: 12px;
+}
+
+.nut button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: #0f766e;
+  color: #FFFFFF;
+  font-weight: bold;
+}
+
+.nut-lai {
+  background: #e2e8f0;
+  color: #334155;
+}
