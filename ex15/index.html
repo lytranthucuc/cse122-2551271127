@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 15 - Máy tính bỏ túi đơn giản (Calculator)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="may-tinh" aria-label="Máy tính bỏ túi">
+        <div class="man-hinh">
+            <div class="phep-tinh" id="phep-tinh"></div>
+            <div class="ket-qua" id="ket-qua">0</div>
+        </div>
+
+        <div class="ban-phim" id="ban-phim">
+            <button type="button" class="nut nut-xoa" data-hanh-dong="xoa">C</button>
+            <button type="button" class="nut nut-phep" data-hanh-dong="ngoac">( )</button>
+            <button type="button" class="nut nut-phep" data-gia-tri="%">%</button>
+            <button type="button" class="nut nut-phep" data-gia-tri="÷">÷</button>
+
+            <button type="button" class="nut nut-so" data-gia-tri="7">7</button>
+            <button type="button" class="nut nut-so" data-gia-tri="8">8</button>
+            <button type="button" class="nut nut-so" data-gia-tri="9">9</button>
+            <button type="button" class="nut nut-phep" data-gia-tri="×">×</button>
+
+            <button type="button" class="nut nut-so" data-gia-tri="4">4</button>
+            <button type="button" class="nut nut-so" data-gia-tri="5">5</button>
+            <button type="button" class="nut nut-so" data-gia-tri="6">6</button>
+            <button type="button" class="nut nut-phep" data-gia-tri="−">−</button>
+
+            <button type="button" class="nut nut-so" data-gia-tri="1">1</button>
+            <button type="button" class="nut nut-so" data-gia-tri="2">2</button>
+            <button type="button" class="nut nut-so" data-gia-tri="3">3</button>
+            <button type="button" class="nut nut-phep" data-gia-tri="+">+</button>
+
+            <button type="button" class="nut nut-so nut-khong" data-gia-tri="0">0</button>
+            <button type="button" class="nut nut-so" data-gia-tri=".">.</button>
+            <button type="button" class="nut nut-bang" data-hanh-dong="bang">=</button>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
