@@ -1,0 +1,156 @@
+:root {
+    --mau-nen-trang: #e2e8f0;
+    --mau-vo: #111827;
+    --mau-man-hinh: #022c22;
+    --mau-chu-man-hinh: #4ade80;
+    --mau-so: #25313f;
+    --mau-so-hover: #334155;
+    --mau-phep: #0d6efd;
+    --mau-phep-hover: #0b5ed7;
+    --mau-xoa: #dc2626;
+    --mau-xoa-hover: #b91c1c;
+    --mau-bang: #16a34a;
+    --mau-bang-hover: #15803d;
+    --mau-chu-nut: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: var(--mau-nen-trang);
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    padding: 18px;
+    background-color: var(--mau-vo);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    background-color: var(--mau-man-hinh);
+    color: var(--mau-chu-man-hinh);
+    font-family: "Courier New", Consolas, monospace;
+    text-align: right;
+    padding: 14px 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    min-height: 86px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.phep-tinh {
+    font-size: 16px;
+    min-height: 22px;
+    opacity: 0.85;
+    word-break: break-all;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    word-break: break-all;
+}
+
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nut {
+    height: 54px;
+    border: none;
+    border-radius: 10px;
+    color: var(--mau-chu-nut);
+    font-size: 19px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+.nut:active {
+    transform: scale(0.95);
+}
+
+.nut-so {
+    background-color: var(--mau-so);
+}
+
+.nut-so:hover {
+    background-color: var(--mau-so-hover);
+}
+
+.nut-phep {
+    background-color: var(--mau-phep);
+}
+
+.nut-phep:hover {
+    background-color: var(--mau-phep-hover);
+}
+
+.nut-xoa {
+    background-color: var(--mau-xoa);
+}
+
+.nut-xoa:hover {
+    background-color: var(--mau-xoa-hover);
+}
+
+.nut-bang {
+    background-color: var(--mau-bang);
+}
+
+.nut-bang:hover {
+    background-color: var(--mau-bang-hover);
+}
+
+.nut-khong {
+    grid-column: span 2;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .may-tinh {
+        width: 100%;
+        max-width: 320px;
+        padding: 14px;
+    }
+
+    .man-hinh {
+        padding: 12px;
+        min-height: 78px;
+    }
+
+    .ket-qua {
+        font-size: 28px;
+    }
+
+    .ban-phim {
+        gap: 8px;
+    }
+
+    .nut {
+        height: 48px;
+        font-size: 17px;
+    }
+}
