@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 16 - Danh sách việc cần làm (To-do List)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <article class="ung-dung">
+        <header>
+            <h1>Danh sách việc cần làm</h1>
+            <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+        </header>
+
+        <form class="thanh-nhap" id="form-viec">
+            <input type="text" id="nhap-viec" placeholder="Hoàn thành bài tập Lập trình Web" aria-label="Nhập tên công việc mới">
+            <button type="submit" class="nut-them">Thêm</button>
+        </form>
+
+        <ul class="danh-sach" id="danh-sach" aria-label="Danh sách công việc"></ul>
+
+        <footer class="chan-trang" id="chan-trang">Còn 0 việc chưa hoàn thành</footer>
+    </article>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
