@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chế độ Tối / Sáng</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="toi">
+    <main class="khung-trang">
+        <header class="thanh-dau">
+            <h1>Chế độ Tối / Sáng</h1>
+            <button type="button" class="cong-gat" id="cong-gat" role="switch" aria-checked="true" aria-label="Chuyển đổi chế độ Tối và Sáng">
+                <span class="cham-tron"></span>
+            </button>
+        </header>
+
+        <section class="danh-sach-the">
+            <article class="the">
+                <h2>Biến CSS (CSS Variables)</h2>
+                <p>Toàn bộ màu sắc được khai báo trong :root và ghi đè bằng class .toi.</p>
+            </article>
+
+            <article class="the">
+                <h2>Chuyển đổi bằng JavaScript</h2>
+                <p>Nút gạt thêm/bỏ class .toi trên &lt;body&gt; — mọi thành phần tự đổi màu.</p>
+            </article>
+
+            <article class="the">
+                <h2>Chuyển màu mượt</h2>
+                <p>Dùng transition để màu nền và chữ chuyển dần, không bị giật.</p>
+            </article>
+        </section>
+
+        <p class="trang-thai" id="trang-thai">Đây là giao diện ở chế độ TỐI (đang bật).</p>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
