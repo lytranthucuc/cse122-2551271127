@@ -1,0 +1,130 @@
+:root {
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+}
+
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, "Segoe UI", sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+    background-color: var(--nen);
+    color: var(--chu);
+    padding: 28px;
+    transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.khung-trang {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.thanh-dau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.thanh-dau h1 {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.cong-gat {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid var(--vien);
+    background-color: var(--vien);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+body.toi .cong-gat {
+    background-color: var(--nhan);
+    border-color: var(--nhan);
+}
+
+.cham-tron {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+body.toi .cham-tron {
+    transform: translateX(32px);
+}
+
+.danh-sach-the {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.the {
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    padding: 20px 24px;
+    transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.the h2 {
+    color: var(--nhan);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    transition: color 0.35s ease;
+}
+
+.trang-thai {
+    font-size: 13.5px;
+    opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+        font-size: 14px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 21px;
+    }
+
+    .the {
+        padding: 16px;
+    }
+
+    .the h2 {
+        font-size: 16px;
+    }
+}
